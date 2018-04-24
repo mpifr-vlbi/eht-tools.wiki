@@ -30,7 +30,7 @@ Apart from monitoring the schedule progres m6schedulemon.py checks the setup and
 
 **Screenshots**
 
-to be uploaded
+to be done
 
 
 
